@@ -1,5 +1,5 @@
 
-# To-Do List - Gestión de Tareas
+# To-Do List - Gestión de Tareas y Test
 
 ## Descripción
 
@@ -21,8 +21,8 @@ Aplicación de gestión de tareas (To-Do List) implementada en **Python** que cu
 
 ### 1) Clona o descarga el repositorio:
 ```bash
-git clone https://github.com/TuUsuario/ToDo_Testing_Walter_v2.git
-cd ToDo_Testing_Walter_v2
+git clone https://github.com/JannPi10/Jann-ToDo.git
+cd Jann-ToDo
 ```
 
 ### 2) Crea un entorno virtual (opcional pero recomendado):
@@ -98,4 +98,3 @@ El proyecto está cubierto por **más del 85%** de pruebas y cubre los siguiente
 
 - **Configura tu entorno:** Si trabajas con un entorno virtual, asegúrate de activarlo cada vez que inicies el proyecto.
   
-- **CI/CD:** Si prefieres, puedes configurar este proyecto en un servicio de CI/CD como GitHub Actions o Travis CI para ejecutar pruebas de manera automatizada.
